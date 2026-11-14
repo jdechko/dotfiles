@@ -30,4 +30,4 @@ alias dotfiles="cd $DOTFILES"
 alias home="cd $HOME"
 alias library="cd $HOME/Library"
 export PATH="$HOME/.local/bin:$PATH"
-alias librium='cd ~/Documents/Librium'
+alias librium='cd ~/Developer/Apps/Librium'
